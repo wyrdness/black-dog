@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/black-dog",
     "maintainers": [
       {
@@ -16,110 +16,356 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "black-dog",
     "name": "Black Dog",
-    "aliases": [],
-    "category": "MEMBERSHIP_|_WORLDWIDE_|",
-    "subcategory": "Black dog as manifestation of unconscious",
+    "aliases": [
+      { "name": "Black Shuck", "region": "East Anglia (Norfolk, Suffolk, Essex)", "meaning": "Likely from Old English scucca, 'devil/fiend'" },
+      { "name": "Padfoot", "region": "Yorkshire (Wakefield, Leeds, Pudsey, Bradford)" },
+      { "name": "Barghest", "region": "Yorkshire (especially York)" },
+      { "name": "Gytrash", "region": "Northern England" },
+      { "name": "Cù Sìth", "language": "Scottish Gaelic", "region": "Scottish Highlands", "meaning": "'Fairy dog' — large dark-green hound" },
+      { "name": "Gurt Dog", "region": "Somerset", "meaning": "Protective rather than malevolent black dog" },
+      { "name": "Moddey Dhoo", "language": "Manx", "region": "Isle of Man", "meaning": "'Black dog'" },
+      { "name": "Galleytrot", "region": "Suffolk" },
+      { "name": "Skriker", "region": "Lancashire / Yorkshire" }
+    ],
+    "category": "CRYPTID",
+    "subcategory": "Spectral / phantom hound",
     "tags": [
-      "resonate-with-tradition"
+      "british-folklore",
+      "spectral-dog",
+      "death-omen",
+      "british-isles",
+      "phantom",
+      "cryptid"
     ],
     "status": "documented",
     "description": {
-      "summary": "The **Black Dog** represents one of the most widespread and enduring supernatural phenomena in British and Irish folklore—a spectral hound that has haunted the imagination of the British Isles for over a millennium.",
-      "full": "The **Black Dog** represents one of the most widespread and enduring supernatural phenomena in British and Irish folklore—a spectral hound that has haunted the imagination of the British Isles for over a millennium. Found in virtually **every region of England, Scotland, Wales, and Ireland**, these phantom hounds appear in an astonishing variety of forms and regional traditions, yet share common characteristics: **large size, dark coloration (usually black), glowing eyes, and associations with death, the supernatural, and liminal spaces**. Unlike specific entities such as [Black Shuck](/black-shuck) (the famous East Anglian variant), this overview examines the **general phenomenon** of black dog apparitions across the British Isles—their regional varieties, cultural meanings, historical development, and place in the broader context of European folklore. Black dog legends represent a complex and often **contradictory tradition**: these creatures may be **omens of death** or **protective guardians**, **demons** or **ancestral spirits**, **harbingers of doom** or **helpful guides**. This duality reflects the liminal nature of the phenomenon itself—existing at the boundary between life and death, natural and supernatural, terror and comfort. The phenomenon has influenced literature, inspired local legends, and continues to generate reports in the modern era, making it one of the most persistent supernatural traditions in Western folklore."
+      "summary": "A spectral or phantom black hound of British and Irish folklore, often interpreted as a death-omen or guardian, appearing on lonely roads, churchyards, and bridges throughout the British Isles.",
+      "full": "The Black Dog is one of the most pervasive supernatural figures in the folklore of the British Isles. Reports describe a large hound — typically calf- or even horse-sized — with shaggy black fur and (often) glowing red or fiery eyes. Across regional traditions the Black Dog is linked to specific names: Black Shuck in East Anglia, Padfoot in Yorkshire, Barghest in York, Gytrash in northern England, Cù Sìth in the Scottish Highlands, Moddey Dhoo on the Isle of Man, and many others. In most traditions the Black Dog is a death omen — to see one is to learn that you, or someone you love, will soon die — but in a minority of cases (notably the Gurt Dog of Somerset) it is a protective guardian. The most famous single incident is the 4 August 1577 appearance of Black Shuck during a thunderstorm at Holy Trinity Church, Blythburgh, and St Mary's Church, Bungay, in Suffolk, recorded in Abraham Fleming's pamphlet 'A Straunge and Terrible Wunder'. The legend influenced both the Reverend Sabine Baring-Gould's compendia and Arthur Conan Doyle's 1902 novel The Hound of the Baskervilles, drawn in part from West Country traditions about Squire Richard Cabell. Folklorists including Theo Brown, Ethel H. Rudkin, and Katharine Briggs have catalogued the regional variations. Modern reports continue, and the figure has been productively connected to deeper European death-dog traditions (Cerberus, Garmr, Cŵn Annwn)."
     },
     "etymology": {
-      "origin": "| Celtic and Anglo-Saxon |",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "The English compound 'black dog' is straightforwardly descriptive. Regional names have varied origins: 'Shuck' from Old English scucca ('devil, fiend'); 'Barghest' uncertain (variously from 'burrow ghost' or 'bier ghost'); 'Cù Sìth' from Scottish Gaelic for 'fairy dog'.",
+      "meaning": "A large, ominous, spectral hound; in most traditions associated with death and judgement.",
+      "first_use": "Medieval English; the 1577 Bungay/Blythburgh pamphlet (Abraham Fleming) is one of the earliest extensively documented cases."
     }
   },
+
   "classification": {
     "taxonomy": {
-      "category": "MEMBERSHIP_|_WORLDWIDE_|",
-      "type": "Black dog as manifestation of unconscious",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "category": "CRYPTID",
+      "type": "Spectral animal",
+      "subtype": "Phantom hound",
+      "variant": "British and Irish folklore"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "black-shuck", "name": "Black Shuck", "relationship": "regional_variant", "description": "East Anglian black dog tradition" },
+      { "id": "cu-sith", "name": "Cù Sìth", "relationship": "regional_variant", "description": "Scottish Highland fairy dog" },
+      { "id": "el-cadejo", "name": "El Cadejo", "relationship": "similar", "description": "Central American black/white dog spirit pair" },
+      { "id": "rolling-calf", "name": "Rolling Calf", "relationship": "similar", "description": "Jamaican spectral animal of similar omen function" },
+      { "id": "cerberus", "name": "Cerberus", "relationship": "related", "description": "Greek hound of the underworld; canonical 'death-dog' antecedent" },
+      { "id": "wild-hunt", "name": "Wild Hunt", "relationship": "related", "description": "Northern European spectral procession sometimes accompanied by hounds" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "height": { "min": 0.6, "max": 1.5, "unit": "meters", "confidence": "low" },
+      "coloration": ["black", "shaggy black with fiery red eyes", "in Scottish tradition, dark green (Cù Sìth)"],
+      "features": [
+        { "feature": "Large size", "description": "Typically described as calf-sized or larger; some accounts (Cù Sìth, Black Shuck) liken it to a horse or pony", "frequency": "always" },
+        { "feature": "Glowing eyes", "description": "Fiery red or orange eyes are the most consistent supernatural marker; some (e.g. W. A. Dutt's 1901 Black Shuck) report a single central eye", "frequency": "common" },
+        { "feature": "Silent footfalls", "description": "Despite its size, the dog often pads silently; some traditions reverse this, hearing pad-footed steps without seeing the dog (Padfoot)", "frequency": "common" },
+        { "feature": "Shape-shifting", "description": "Several variants (Gytrash, Cù Sìth) shift between dog, calf, mule, or horse forms", "frequency": "occasional" },
+        { "feature": "Association with weather", "description": "Black Shuck and similar dogs are linked with thunderstorms and lightning; the 1577 Bungay/Blythburgh appearance is the type case", "frequency": "common" }
+      ],
+      "morphology": "A canid form, exaggerated in scale. The traditional Cù Sìth is described as the size of a young bullock, with very large paws and a coiled or plaited tail."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Death-omen presence", "description": "Sighting the Black Dog foretells the imminent death of the witness or a family member in most regional traditions", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Path guardianship", "description": "Some Black Dogs (Gurt Dog of Somerset; some Cù Sìth) protect lone travellers, especially women and children, on dangerous roads", "frequency": "occasional", "evidence_level": "folklore" },
+      { "ability": "Disappearance", "description": "Vanishes abruptly when approached or addressed", "frequency": "common", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "variable",
+      "social_structure": "solitary",
+      "habitat_preference": ["Lonely roads and bridges", "Churchyards", "Crossroads", "Sites of execution", "Coastal paths in East Anglia"],
+      "patterns": [
+        "Most often encountered alone, at night, on a lonely road",
+        "Frequently appears at parish boundaries and crossroads",
+        "Storm-associated apparitions (especially Black Shuck) — 1577 Bungay/Blythburgh"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "| Celtic and Anglo-Saxon |",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Throughout the British Isles, with regionally distinctive names and personalities; closely related figures appear in continental Europe (German Höllenhund, Scandinavian Garmr) and in the African and Caribbean diaspora (Rolling Calf, Cadejo).",
+      "continents": ["Europe"],
+      "countries": ["United Kingdom", "Ireland", "Isle of Man"],
+      "regions": [
+        "East Anglia (Norfolk, Suffolk, Essex)",
+        "Yorkshire",
+        "Lancashire",
+        "Cornwall and Devon (West Country)",
+        "Scottish Highlands",
+        "Isle of Man",
+        "Wales (Cŵn Annwn — closely related)"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Bungay and Blythburgh (Suffolk)",
+        "location": {
+          "description": "Holy Trinity Church, Blythburgh, and St Mary's Church, Bungay",
+          "country": "United Kingdom",
+          "region": "Suffolk",
+          "coordinates": { "latitude": 52.32, "longitude": 1.59 }
+        },
+        "peak_period": "1577",
+        "notes": "Site of the canonical 4 August 1577 Black Shuck incident"
+      },
+      {
+        "name": "Tring, Hertfordshire",
+        "location": {
+          "description": "Tring, Hertfordshire",
+          "country": "United Kingdom",
+          "region": "Hertfordshire",
+          "coordinates": { "latitude": 51.795, "longitude": -0.660 }
+        },
+        "peak_period": "1751",
+        "notes": "Reputed haunting site of Thomas Colley, executed for the lynching of Ruth Osborne; a black dog with rattling chains was reported in the 19th century"
+      },
+      {
+        "name": "Buckfastleigh, Devon",
+        "location": {
+          "description": "Tomb of Squire Richard Cabell, Holy Trinity Church",
+          "country": "United Kingdom",
+          "region": "Devon",
+          "coordinates": { "latitude": 50.484, "longitude": -3.776 }
+        },
+        "peak_period": "1677",
+        "notes": "Folklore around Cabell's death (1677) is a likely partial inspiration for The Hound of the Baskervilles"
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "1127",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Peterborough Chronicle entry on the 'wild hunt' of black hounds (often cited as the earliest English Black Dog reference)"
+      },
+      "peak_activity_periods": [
+        { "period": "1577", "description": "Bungay and Blythburgh apparitions; Abraham Fleming's pamphlet" },
+        { "period": "19th century", "description": "Folkloric collection era; Sabine Baring-Gould, William Henderson, Edwin Sidney Hartland record numerous local Black Dog traditions" },
+        { "period": "1901", "description": "W. A. Dutt's Highways and Byways in East Anglia gives the canonical modern description of Black Shuck" }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "| Celtic and Anglo-Saxon |",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Northern European folkloric tradition of death-dogs (cf. Garmr in Norse myth; Cŵn Annwn in Welsh; Cerberus in Greek), overlaid with Christian moralisation of dogs as devils.",
+      "earliest_accounts": "Peterborough Chronicle entry of 1127 describing black hounds with red eyes accompanying a spectral hunt; medieval and early modern English chronicles thereafter.",
+      "folklore_connections": "Connected to the Wild Hunt; to Welsh Cŵn Annwn (hounds of Annwn); to Norse Garmr; and to the broader 'hellhound' / 'dog of death' Indo-European motif."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1127", "event": "Peterborough Chronicle records 'huntsmen' with red-eyed black hounds heard around the abbey", "significance": "Earliest English-language reference often cited as Black Dog folklore", "source": "Peterborough Chronicle (Anglo-Saxon Chronicle E)" },
+      { "date": "1577-08-04", "event": "Black Shuck reportedly appears during a thunderstorm at Blythburgh and Bungay, Suffolk, killing several parishioners", "significance": "Foundational early-modern Black Dog incident", "source": "Abraham Fleming, 'A Straunge and Terrible Wunder' (1577)" },
+      { "date": "1677", "event": "Death of Squire Richard Cabell at Brook Manor, Buckfastleigh, Devon", "significance": "Cabell legend (huntsman pursued by ghostly hounds) is a partial source for The Hound of the Baskervilles", "source": "Local Devon parish tradition" },
+      { "date": "1751-08-24", "event": "Execution of Thomas Colley at Gubblecote for the murder of Ruth Osborne; black-dog ghost reported nearby", "significance": "19th-century black dog story tied to a specific historical execution", "source": "St Albans Mercury contemporary coverage; Henderson 1879" },
+      { "date": "1901", "event": "W. A. Dutt publishes Highways and Byways in East Anglia, including the canonical Black Shuck description", "significance": "Anchors the modern image of the East Anglian Black Dog", "source": "Dutt, W. A. (1901), Highways and Byways in East Anglia" },
+      { "date": "1902", "event": "Arthur Conan Doyle publishes The Hound of the Baskervilles", "significance": "Establishes the Black Dog as a global cultural reference via Sherlock Holmes", "source": "Doyle, A. C. (1902), The Hound of the Baskervilles" },
+      { "date": "1938", "event": "Ethel H. Rudkin publishes 'The Black Dog' (Folklore 49:111–131), the first major folkloric survey", "significance": "Foundational scholarly treatment", "source": "Rudkin, E. H. (1938), Folklore 49:111–131" },
+      { "date": "1958", "event": "Theo Brown publishes 'The Black Dog' (Folklore 69:175–192) on Devon and West-Country traditions", "significance": "Second canonical scholarly survey", "source": "Brown, T. (1958), Folklore 69:175–192" },
+      { "date": "2014", "event": "Excavations at Leiston Abbey (Suffolk) uncover the skeleton of an unusually large dog", "significance": "Reported in tabloid press as 'remains of Black Shuck'; archaeologists are sceptical", "source": "DigVentures and BBC News coverage, May 2014" }
+    ],
+    "modern_era": "The Black Dog remains a standard fixture of British folklore studies and popular culture, with regional festivals (Bungay's Black Dog Marathon and brewery branding) and continuing reports collected by groups such as the Society for Psychical Research. The figure is treated as folklore rather than as a scientific zoological hypothesis."
   },
+
   "sightings": {
     "statistics": {
-      "total_documented": 0,
-      "verified": 0,
-      "disputed": 0,
-      "debunked": 0
+      "date_range": { "earliest": "1127", "latest": "21st century" }
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "black-dog-1577-bungay-blythburgh",
+        "name": "Bungay and Blythburgh storm apparition (Black Shuck)",
+        "date": { "value": "1577-08-04", "precision": "exact" },
+        "location": {
+          "description": "St Mary's Church, Bungay, and Holy Trinity Church, Blythburgh, Suffolk",
+          "country": "United Kingdom",
+          "region": "Suffolk",
+          "locality": "Bungay / Blythburgh",
+          "coordinates": { "latitude": 52.32, "longitude": 1.59, "precision": "approximate" }
+        },
+        "witnesses": { "count": 0, "types": ["Parishioners (per pamphlet)"], "credibility_factors": ["Documented in a 1577 printed pamphlet", "Physical scorch marks at Blythburgh north door cited locally"] },
+        "description": "On Sunday 4 August 1577, during a violent thunderstorm, a great black dog reportedly burst into St Mary's Church, Bungay, killing two parishioners. The same dog was reported the same day at Holy Trinity Church, Blythburgh, where it killed a man and a boy and damaged the steeple. Scorch marks on the north door at Blythburgh are still pointed out as the dog's claw-marks.",
+        "conditions": { "weather": "Violent thunderstorm", "visibility": "Storm darkness inside church", "time_of_day": "Morning service", "duration": "Brief (during the height of the storm)" },
+        "evidence": ["Abraham Fleming pamphlet (1577)", "Scorch marks at Blythburgh church door (local tradition)"],
+        "credibility": { "rating": "low", "factors": ["Single contemporary printed source", "Period of pamphlet sensationalism"], "notes": "Foundational early-modern Black Dog case, frequently retold." },
+        "sources": ["Fleming, A. (1577), A Straunge and Terrible Wunder", "Westwood & Simpson (2005), The Lore of the Land"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
-    "physical": [],
-    "photographic": [],
-    "video": [],
-    "audio": [],
-    "trace": []
+    "physical": [
+      {
+        "id": "black-dog-evidence-blythburgh-doors",
+        "type": "site marking",
+        "name": "Blythburgh church 'scorch marks'",
+        "date": "1577",
+        "description": "Marks on the north door of Holy Trinity Church, Blythburgh, locally identified as the claw-burns left by Black Shuck during the 1577 storm.",
+        "location": "Holy Trinity Church, Blythburgh, Suffolk, UK",
+        "status": "disputed",
+        "analysis": "The marks exist but their interpretation as supernatural relics is local tradition rather than verified evidence.",
+        "source": "Local parish tradition; Westwood & Simpson (2005)"
+      },
+      {
+        "id": "black-dog-evidence-leiston-skeleton",
+        "type": "skeletal remains",
+        "name": "Leiston Abbey large dog skeleton (2014)",
+        "date": "2014-05",
+        "description": "Skeleton of a large dog excavated by DigVentures at Leiston Abbey, Suffolk, sensationalised in tabloid coverage as 'the remains of Black Shuck'.",
+        "location": "Leiston Abbey, Suffolk, UK",
+        "status": "disputed",
+        "analysis": "The dog is large but consistent with documented historical breeds; the Black Shuck identification is journalistic embellishment.",
+        "source": "DigVentures excavation report (2014); BBC News coverage"
+      }
+    ],
+    "documentary": [
+      {
+        "id": "black-dog-evidence-fleming-1577",
+        "type": "pamphlet",
+        "name": "A Straunge and Terrible Wunder (Fleming 1577)",
+        "date": "1577",
+        "description": "Abraham Fleming's 1577 printed account of the Bungay/Blythburgh apparitions, the foundational early-modern documentary source for the legend.",
+        "status": "verified",
+        "analysis": "Genuine 16th-century printed pamphlet; its credibility as a record is limited by the genre.",
+        "source": "Fleming, A. (1577), A Straunge and Terrible Wunder, London"
+      },
+      {
+        "id": "black-dog-evidence-rudkin-1938",
+        "type": "scholarly article",
+        "name": "Rudkin (1938) 'The Black Dog'",
+        "date": "1938",
+        "description": "Ethel H. Rudkin's foundational survey of Black Dog folklore in Lincolnshire and beyond.",
+        "status": "verified",
+        "analysis": "First major folkloristic catalogue of the phenomenon; widely cited.",
+        "source": "Rudkin, E. H. (1938), Folklore 49:111–131"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "paranormal": [
+      {
+        "name": "Death omen / psychopomp",
+        "description": "The Black Dog is a supernatural messenger or guide of the dead, fulfilling a death-omen role within a Christianised version of older European death-dog mythology.",
+        "proponents": ["Theo Brown", "Katharine Briggs"],
+        "evidence_cited": ["Patterns of sightings before deaths recorded in folklore archives", "Comparative European death-dog motifs (Garmr, Cerberus, Cŵn Annwn)"]
+      },
+      {
+        "name": "Site memory / haunt",
+        "description": "Some Black Dog sightings are interpreted as place-bound hauntings, often at sites of execution, suicide, or violent death.",
+        "proponents": ["Society for Psychical Research collectors"],
+        "evidence_cited": ["Tring (Thomas Colley, 1751) tradition", "Buckfastleigh (Richard Cabell, 1677) tradition"]
+      }
+    ],
+    "scientific": [
+      {
+        "name": "Folkloric continuity",
+        "description": "The Black Dog is a culturally transmitted figure rooted in pre-Christian death-dog mythology, periodically refreshed by storytelling, weather events, and misidentification of large dogs at night.",
+        "proponents": ["Theo Brown", "Jacqueline Simpson", "Jennifer Westwood"],
+        "evidence_cited": ["Distribution of motifs across English regions matches known patterns of folkloric transmission, not a biological range"]
+      },
+      {
+        "name": "Misidentification of large dogs at night",
+        "description": "Many modern sightings can be explained as fleeting glimpses of large mastiff- or great dane-type dogs at twilight or in storms, with eye-shine producing the 'fiery eye' effect.",
+        "proponents": ["Skeptical analysts (Joe Nickell)"],
+        "evidence_cited": ["Documented mistaken-identity sightings of dogs at night", "Tapetum lucidum eye-shine in domestic dogs"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Composite legend with no single referent",
+        "description": "The 'Black Dog' is best treated as a literary-folkloric category that gathers up many distinct local traditions; there is no single supernatural or biological referent.",
+        "proponents": ["Jacqueline Simpson"],
+        "evidence_cited": ["Mapping of the regional names (Padfoot, Barghest, Gytrash) to non-overlapping local oral traditions"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "East Anglian Black Shuck",
+        "Yorkshire Padfoot, Barghest, and Gytrash",
+        "Lancashire Skriker",
+        "West Country Cabell hound",
+        "Scottish Cù Sìth",
+        "Manx Moddey Dhoo"
+      ],
+      "stories": [
+        "1577 Bungay/Blythburgh apparition",
+        "Cabell of Buckfastleigh (1677) — partial source of The Hound of the Baskervilles",
+        "Thomas Colley of Tring (1751)",
+        "Peel Castle Moddey Dhoo (Isle of Man)"
+      ],
+      "beliefs": "Black Dog encounters are most often interpreted as omens; in a minority of regions (Somerset Gurt Dog) the dog is benign or protective."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "The Hound of the Baskervilles — Arthur Conan Doyle (1902)",
+        "Jane Eyre — Charlotte Brontë (1847) [Gytrash reference]",
+        "The Lore of the Land — Westwood & Simpson (2005)",
+        "Padfoot in Harry Potter — J. K. Rowling (1990s–2000s)"
+      ],
+      "film_tv": [
+        "The Hound of the Baskervilles (multiple film adaptations, 1939, 1959, 2002)",
+        "Sherlock — 'The Hounds of Baskerville' (BBC, 2012)",
+        "Curse of the Black Shuck (2020)"
+      ],
+      "games": [
+        "Black Shuck and Padfoot in modern fantasy RPGs (e.g. The Witcher series adjacencies)"
+      ],
+      "music": [
+        "Black Shuck — The Darkness (2003)",
+        "Hound — Robyn Hitchcock (1989)"
+      ],
+      "other": [
+        "Bungay town crest features the Black Dog",
+        "British pub names ('The Black Dog')"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "Ethel H. Rudkin", "affiliation": "Folklorist (Lincolnshire)", "contribution": "1938 Folklore survey 'The Black Dog'", "period": "1930s" },
+      { "name": "Theo Brown", "affiliation": "University of Exeter (folklore)", "contribution": "1958 Folklore survey, especially Devon traditions", "period": "1950s–1980s" },
+      { "name": "Katharine Briggs", "affiliation": "Folklore Society", "contribution": "An Encyclopedia of Fairies and A Dictionary of British Folk-Tales — extensive Black Dog entries", "period": "1960s–1980s" },
+      { "name": "Jacqueline Simpson", "affiliation": "Folklore Society", "contribution": "The Lore of the Land (with Jennifer Westwood, 2005) — comprehensive Black Dog gazetteer", "period": "1970s–present" }
+    ],
+    "organizations": [
+      { "name": "The Folklore Society", "url": "https://folklore-society.com", "focus": "Publishes Folklore, foundational venue for Black Dog scholarship" },
+      { "name": "Society for Psychical Research", "url": "https://www.spr.ac.uk", "focus": "Collects modern Black Dog sighting reports" }
+    ],
+    "ongoing_studies": "Active folkloristic and literary research; not an active field for cryptozoology or biology."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "fleming-1577", "type": "book", "title": "A Straunge and Terrible Wunder", "authors": ["Abraham Fleming"], "publication": "London", "date": "1577" },
+    { "id": "rudkin-1938", "type": "paper", "title": "The Black Dog", "authors": ["Ethel H. Rudkin"], "publication": "Folklore 49(2):111–131", "date": "1938" },
+    { "id": "brown-1958", "type": "paper", "title": "The Black Dog", "authors": ["Theo Brown"], "publication": "Folklore 69(3):175–192", "date": "1958" },
+    { "id": "westwood-simpson-2005", "type": "book", "title": "The Lore of the Land: A Guide to England's Legends", "authors": ["Jennifer Westwood", "Jacqueline Simpson"], "publication": "Penguin", "date": "2005", "isbn": "978-0141021034" },
+    { "id": "doyle-1902", "type": "book", "title": "The Hound of the Baskervilles", "authors": ["Arthur Conan Doyle"], "publication": "George Newnes", "date": "1902" },
+    { "id": "dutt-1901", "type": "book", "title": "Highways and Byways in East Anglia", "authors": ["W. A. Dutt"], "publication": "Macmillan", "date": "1901" },
+    { "id": "wikipedia-black-dog", "type": "website", "title": "Black dog (folklore)", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Black_dog_(folklore)", "accessed": "2026-05-07" }
+  ]
 }
